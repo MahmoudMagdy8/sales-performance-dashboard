@@ -79,5 +79,5 @@ The workbook includes everything from raw data to a fully interactive dashboard 
 ## 👤 Author
 
 **Mahmoud Magdy**
-Data Entry Specialist | Aspiring Data Analyst
+ Data Analyst
 [LinkedIn](https://www.linkedin.com/in/mahmoudmagdybarakat)
